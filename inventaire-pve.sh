@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # inventaire-pve.sh
+# SPDX-License-Identifier: MIT
 # A lancer en root sur l'hote Proxmox VE.
 # Usage :
 #   ./inventaire-pve.sh [fichier.json]   inventaire JSON (defaut : ./pve-inventory.json)
