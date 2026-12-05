@@ -59,4 +59,9 @@ host  pve   pve       running  192.168.1.10   pveproxy,pvedaemon,pvestatd
 - Sans nmap ni qemu-guest-agent, les VM ont un champ services vide
 - Le scan nmap des VM porte sur le top 200 des ports, modifiable dans la ligne nmap du script
 
+## Licence
+
+MIT, voir le fichier LICENSE. Copyright (c) 2026 mat.
+
+
 Fait avec ❤️ en France 🇫🇷 avec Mistral AI
